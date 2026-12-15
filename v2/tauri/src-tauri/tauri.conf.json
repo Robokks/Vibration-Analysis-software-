@@ -1,0 +1,17 @@
+{
+  "productName": "NVH Analyzer",
+  "version": "0.1.0",
+  "identifier": "com.nvh.analyzer",
+  "build": {
+    "frontendDist": "../../frontend/dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "NVH Analyzer",
+        "width": 1280,
+        "height": 800
+      }
+    ]
+  }
+}
